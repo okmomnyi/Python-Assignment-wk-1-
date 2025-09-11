@@ -1,0 +1,29 @@
+# Simple Calculator
+
+# Get numbers and operation from user
+num1 = input("Enter first number: ")
+num2 = input("Enter second number: ")
+op = input("Enter operation (+, -, *, /): ")
+
+# Convert numbers from strings to floats
+num1 = float(num1)
+num2 = float(num2)
+
+# Do the math
+if op == "+":
+    result = num1 + num2
+    print(num1, "+", num2, "=", result)
+elif op == "-":
+    result = num1 - num2
+    print(num1, "-", num2, "=", result)
+elif op == "*":
+    result = num1 * num2
+    print(num1, "*", num2, "=", result)
+elif op == "/":
+    if num2 != 0:
+        result = num1 / num2
+        print(num1, "/", num2, "=", result)
+    else:
+        print("You can't divide by zero!")
+else:
+    print("That is not a valid operation.")
